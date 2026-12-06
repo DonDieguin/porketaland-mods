@@ -186,11 +186,6 @@
       "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90"
     },
     {
-      "file": "easy_npc-forge-1.20.1-7.21.0.jar",
-      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/easy_npc-forge-1.20.1-7.21.0.jar",
-      "sha256": "9f7afdd86fa77b311930cc9f311af25d8cf8baa01d663baae82604595b772ae6"
-    },
-    {
       "file": "easy_npc_bundle-forge-1.20.1-7.22.2.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/easy_npc_bundle-forge-1.20.1-7.22.2.jar",
       "sha256": "f528a4d2626d022fbe3dad0e38d64a50f2745401504f43c9ed18b0df2bf6d036"
