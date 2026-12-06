@@ -1,6 +1,11 @@
 {
   "mods": [
     {
+      "file": "1.16.5-1.20.1-Belroft-Motors-Mk-18.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/1.16.5-1.20.1-Belroft-Motors-Mk-18.jar",
+      "sha256": "d78495c7f176971ab53370b01c5375a0a49c0672e1b2fa4657c829224bfe0219"
+    },
+    {
       "file": "AdvancementPlaques-1.20.1-forge-1.6.9.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/AdvancementPlaques-1.20.1-forge-1.6.9.jar",
       "sha256": "537f84f1153369d61878965846a8ead7c5eae3a6ad917b04c02521ad76182ad2"
@@ -179,6 +184,21 @@
       "file": "DungeonsArise-1.20.x-2.1.58-release.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/DungeonsArise-1.20.x-2.1.58-release.jar",
       "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90"
+    },
+    {
+      "file": "easy_npc-forge-1.20.1-7.21.0.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/easy_npc-forge-1.20.1-7.21.0.jar",
+      "sha256": "9f7afdd86fa77b311930cc9f311af25d8cf8baa01d663baae82604595b772ae6"
+    },
+    {
+      "file": "easy_npc_bundle-forge-1.20.1-7.22.2.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/easy_npc_bundle-forge-1.20.1-7.22.2.jar",
+      "sha256": "f528a4d2626d022fbe3dad0e38d64a50f2745401504f43c9ed18b0df2bf6d036"
+    },
+    {
+      "file": "easy_npc_config_ui-forge-1.20.1-7.22.2.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/easy_npc_config_ui-forge-1.20.1-7.22.2.jar",
+      "sha256": "76612b833d529a5ca94bf844a3eae9a9ff590e94a01e4823bb9733a78dbbe569"
     },
     {
       "file": "EasyMagic-v8.0.1-1.20.1-Forge.jar",
