@@ -326,6 +326,11 @@
       "sha256": "91ad6b459e0c7a16a9f3dc90230248a696600ceec6646aa23263559b8648dbc3"
     },
     {
+      "file": "Immersive Vehicles-1.20.1-24.0.0.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/Immersive%20Vehicles-1.20.1-24.0.0.jar",
+      "sha256": "274c68a6b6cf9bd5fd97af8358ce2d58fed2a49685f20079d744e8b74800277b"
+    },
+    {
       "file": "immersive_aircraft-1.5.0+1.20.1-forge.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/immersive_aircraft-1.5.0%2B1.20.1-forge.jar",
       "sha256": "7e00754f893d910f301134e0cada37dde0be36c8df15ebf98a5b6512fa664077"
@@ -471,9 +476,19 @@
       "sha256": "8f0c9c29165911ee399ae9a66ee96c5f1ca9c52557bbfcabae2f44e32f5bb718"
     },
     {
+      "file": "MTS Official Pack-1.20.1-V29.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/MTS%20Official%20Pack-1.20.1-V29.jar",
+      "sha256": "a6ca5d37a89fd398cafd96fc8f87673cec5b0247c1651bc0b9f02b23f86c7908"
+    },
+    {
       "file": "notenoughanimations-forge-1.12.6-mc1.20.1.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/notenoughanimations-forge-1.12.6-mc1.20.1.jar",
       "sha256": "66f1f6d61102dd03a4afafe4c9f1d39be9e55dabc8d0821cb46acca1328b525d"
+    },
+    {
+      "file": "OAmP-1.20.1-V3.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/OAmP-1.20.1-V3.jar",
+      "sha256": "cd7791049191317f332f8b8b2dc89ae77eb733d0921fcf1b521f56907293073d"
     },
     {
       "file": "OctoLib-FORGE-0.5.0.1+1.20.1.jar",
@@ -519,6 +534,11 @@
       "file": "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
       "sha256": "beeb560232c8ee691ea446d53194358902eed8ed38d198515906ac724bdde1fb"
+    },
+    {
+      "file": "pointblank-forge-1.20.1-2.2.0.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/pointblank-forge-1.20.1-2.2.0.jar",
+      "sha256": "1ccb60a61e904ac9dd4ea35b0fed087aa6b9d915dc7722b1acc3a48cba48639f"
     },
     {
       "file": "pooltable-forge-1.20.1-1.7.0.jar",
