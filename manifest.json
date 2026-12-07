@@ -56,11 +56,6 @@
       "sha256": "3ee3dca1b56bfba330aab62b13d34db82fda969399f0f1a2319d12ce91138b68"
     },
     {
-      "file": "astikorcartsredux-1.2.5.jar",
-      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/astikorcartsredux-1.2.5.jar",
-      "sha256": "3da8eb296f82fc2dda85a0f7d7d10a568e34c2ce8f763574827853edd672e5f6"
-    },
-    {
       "file": "atg-2.0.3+1.20.1.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/atg-2.0.3%2B1.20.1.jar",
       "sha256": "b41cc9af0c4e147a10345e8160d975a5bd75d149f54279217b07990ba5bff599"
@@ -86,11 +81,6 @@
       "sha256": "d7470921fc5ff988788d43409083f62478aecc91f4b81d7e6b63c80c933d4613"
     },
     {
-      "file": "catfighting-forge-1.20.1-1.2.0.jar",
-      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/catfighting-forge-1.20.1-1.2.0.jar",
-      "sha256": "a5151b5f51cdc236fdc8342dba4aca31603114e960769707d8e176fe575ae7b5"
-    },
-    {
       "file": "christmasfestivity-1.20.1-1.6.3-forge.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/christmasfestivity-1.20.1-1.6.3-forge.jar",
       "sha256": "b7fc1749af768da86798285d8a52218818756904bc425e98fd8d3187ccb67421"
@@ -104,11 +94,6 @@
       "file": "citadel-2.6.3-1.20.1.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/citadel-2.6.3-1.20.1.jar",
       "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce"
-    },
-    {
-      "file": "cleanswing-1.20-1.8.jar",
-      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/cleanswing-1.20-1.8.jar",
-      "sha256": "beb67f1af48b8ba77a8de1a48ea08d97a520a32b490bb4fd9a0da1dfd485a699"
     },
     {
       "file": "cloth-config-11.1.136-forge.jar",
@@ -649,11 +634,6 @@
       "file": "skinrestorer-2.11.1-1.20-forge.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/skinrestorer-2.11.1-1.20-forge.jar",
       "sha256": "4388fdf3c2f2597cea3cde483164f389ce9701a4f27aac760f0e4e5a663038fc"
-    },
-    {
-      "file": "smallships-2.0.2-forge-1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/smallships-2.0.2-forge-1.20.1.jar",
-      "sha256": "9296279c692e424bbd358bc37170708828ddb4c4f683a2074b5e9dfa867d13c8"
     },
     {
       "file": "SmartBrainLib-forge-1.20.1-1.15.jar",
