@@ -121,6 +121,11 @@
       "sha256": "56398103e0e3821c98f21a5b556d57deb0686b9f50868b4278ecb73cc9d2f42c"
     },
     {
+      "file": "constructionwand-1.20.1-2.11.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/constructionwand-1.20.1-2.11.jar",
+      "sha256": "b55ca6f0e734bad848adb06949675136f1d05cb4fb3efdde084c9842c40e1eec"
+    },
+    {
       "file": "Controlling-forge-1.20.1-12.0.2.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/Controlling-forge-1.20.1-12.0.2.jar",
       "sha256": "cff8c3426a77f9e7412262b6d79e423979eff3831e010b3b1ea9677e1ecd74cd"
@@ -224,6 +229,11 @@
       "file": "emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
       "sha256": "ffaac96e37e6fa950080e2eb4aa361aa8b7bd6c4370862f39893ac2d266d7c14"
+    },
+    {
+      "file": "etched-3.0.4.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/etched-3.0.4.jar",
+      "sha256": "18fa648a887eb8ae284e278b1c361c8bffe73947336761d8b1787052dd34fe69"
     },
     {
       "file": "explosiveenhancement-1.2.0.jar",
@@ -349,6 +359,11 @@
       "file": "Immersive Vehicles-1.20.1-24.0.0.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/Immersive%20Vehicles-1.20.1-24.0.0.jar",
       "sha256": "274c68a6b6cf9bd5fd97af8358ce2d58fed2a49685f20079d744e8b74800277b"
+    },
+    {
+      "file": "Immersive-Flight-Simulator 1.0.0 B13.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/Immersive-Flight-Simulator%201.0.0%20B13.jar",
+      "sha256": "c6d2b265a3c59cc7e4a633dee6ad1d3d8715aa71fb30969b31f125eb963c1521"
     },
     {
       "file": "immersive_aircraft-1.5.0+1.20.1-forge.jar",
@@ -489,6 +504,11 @@
       "file": "minevegas-casino-neoforge-1.20.1-1.0.4.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/minevegas-casino-neoforge-1.20.1-1.0.4.jar",
       "sha256": "b1ed70ae21bbe9fe594a540490c46927154a0ab65b3ba47c5d75785697236c8c"
+    },
+    {
+      "file": "minopp-1.5.0+1.20.1-forge.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/minopp-1.5.0%2B1.20.1-forge.jar",
+      "sha256": "2f0383c144228541754f7935053347b0afed771586753d8d981ee2615de7e955"
     },
     {
       "file": "moonlight-1.20-2.16.37-forge.jar",
