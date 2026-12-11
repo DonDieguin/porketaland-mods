@@ -431,6 +431,11 @@
       "sha256": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b"
     },
     {
+      "file": "kubejs-forge-2001.6.5-build.26.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/kubejs-forge-2001.6.5-build.26.jar",
+      "sha256": "1769312192fbf9d72f45054ba61130523bfb471b5f480a4bff8c210ec09400bb"
+    },
+    {
       "file": "letsdo-API-forge-1.2.15-forge.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/letsdo-API-forge-1.2.15-forge.jar",
       "sha256": "d08b99df112cfffb46e289635c79d4ac8397223320abd6469b47e202e23fa28c"
@@ -594,6 +599,11 @@
       "file": "resourcefullib-forge-1.20.1-2.1.29.jar",
       "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/resourcefullib-forge-1.20.1-2.1.29.jar",
       "sha256": "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8"
+    },
+    {
+      "file": "rhino-forge-2001.2.3-build.10.jar",
+      "url": "https://raw.githubusercontent.com/DonDieguin/porketaland-mods/main/mods/rhino-forge-2001.2.3-build.10.jar",
+      "sha256": "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6"
     },
     {
       "file": "rightclickharvest-forge-4.6.1+1.20.1.jar",
